@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Adivinhe o número!!</title>
+    <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+    <main>
+        <div class="container">
+            <section>
+                <h1>Adivinhe o número! Qual o seu palpite?</h1>
+            </section>
+    
+            <section>
+                <form onsubmit="verifyResult(event)">
+                    <input min="1" max="100" type="number" name="number" id="number" placeholder="Chute um número de 1 a 100" required>
+                    <button type="submit">Enviar</button>
+                </form>
+            </section>
+    
+            <section>
+                <p id="result"></p>
+            </section>
+        </div>
+    </main>
+    <script src="./js/main.js"></script>
+</body>
+</html>
